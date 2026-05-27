@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+*.zip
+*.log
+.terraform.lock.hcl
+*.tfplan
+override.tf
+override.tf.json
+crash.log
+*.bak
+*.backup
