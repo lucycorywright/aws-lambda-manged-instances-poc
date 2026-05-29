@@ -4,7 +4,7 @@ provider "aws" {
 }
 
 module "lambda_managed_instances" {
-  source = "../modules/lambda_managed_instances"
+  source = "../module"
 
   lambda_function_name   = var.lambda_function_name
   capacity_provider_name = var.capacity_provider_name
